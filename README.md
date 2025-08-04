@@ -41,7 +41,7 @@ A robust, production-ready Todo List Web API built with **ASP.NET Core 8**, foll
 
 ### 1. Clone the repository
 ```bash
-git clone <repo-url>
+git clone https://github.com/MohamadGhMohamad37/TodoApp.git
 cd Todo
 ```
 
