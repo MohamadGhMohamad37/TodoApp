@@ -1,0 +1,15 @@
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/bin/Debug/net8.0/Todo.Application.deps.json
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/bin/Debug/net8.0/Todo.Application.dll
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/bin/Debug/net8.0/Todo.Application.pdb
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/bin/Debug/net8.0/Todo.Domain.dll
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/bin/Debug/net8.0/Todo.Domain.pdb
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/obj/Debug/net8.0/Todo.Application.csproj.AssemblyReference.cache
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/obj/Debug/net8.0/Todo.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/obj/Debug/net8.0/Todo.Application.AssemblyInfoInputs.cache
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/obj/Debug/net8.0/Todo.Application.AssemblyInfo.cs
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/obj/Debug/net8.0/Todo.Application.csproj.CoreCompileInputs.cache
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/obj/Debug/net8.0/Todo.App.468A55F7.Up2Date
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/obj/Debug/net8.0/Todo.Application.dll
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/obj/Debug/net8.0/refint/Todo.Application.dll
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/obj/Debug/net8.0/Todo.Application.pdb
+/home/bithunter/ELKOOD/Todo/src/Todo.Application/obj/Debug/net8.0/ref/Todo.Application.dll

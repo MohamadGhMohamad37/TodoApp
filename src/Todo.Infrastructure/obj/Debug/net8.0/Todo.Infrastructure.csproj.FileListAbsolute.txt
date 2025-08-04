@@ -1,0 +1,17 @@
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/obj/Debug/net8.0/Todo.Infrastructure.csproj.AssemblyReference.cache
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/obj/Debug/net8.0/Todo.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/obj/Debug/net8.0/Todo.Infrastructure.AssemblyInfoInputs.cache
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/obj/Debug/net8.0/Todo.Infrastructure.AssemblyInfo.cs
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/obj/Debug/net8.0/Todo.Infrastructure.csproj.CoreCompileInputs.cache
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/bin/Debug/net8.0/Todo.Infrastructure.deps.json
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/bin/Debug/net8.0/Todo.Infrastructure.dll
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/bin/Debug/net8.0/Todo.Infrastructure.pdb
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/bin/Debug/net8.0/Todo.Application.dll
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/bin/Debug/net8.0/Todo.Domain.dll
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/bin/Debug/net8.0/Todo.Domain.pdb
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/bin/Debug/net8.0/Todo.Application.pdb
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/obj/Debug/net8.0/Todo.Inf.6F6EFB04.Up2Date
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/obj/Debug/net8.0/Todo.Infrastructure.dll
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/obj/Debug/net8.0/refint/Todo.Infrastructure.dll
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/obj/Debug/net8.0/Todo.Infrastructure.pdb
+/home/bithunter/ELKOOD/Todo/src/Todo.Infrastructure/obj/Debug/net8.0/ref/Todo.Infrastructure.dll
